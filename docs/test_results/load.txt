@@ -1,0 +1,270 @@
+{'roach1': {'sessions': 67, 'status': 'UP', 'ranges_unavailable': 0.0, 'sys_cpu_combined_percent_normalized': 0.053374, 'ranges_underreplicated': 0.0, 'sql_query_count': 283.0}, 'roach2': {'sessions': 67, 'status': 'UP', 'ranges_unavailable': 0.0, 'sys_cpu_combined_percent_normalized': 0.033504, 'sql_query_count': 271.0, 'ranges_underreplicated': 0.0}, 'roach3': {'sessions': 66, 'status': 'UP', 'sys_cpu_combined_percent_normalized': 0.030413, 'ranges_underreplicated': 0.0, 'ranges_unavailable': 0.0, 'sql_query_count': 266.0}}
+table, range, leaseholder, voters [('product', 64, 1, [1, 2, 3]), ('warehouse', 65, 3, [1, 2, 3]), ('supplier', 66, 1, [1, 2, 3]), ('purchase', 67, 2, [1, 2, 3]), ('sale', 68, 2, [1, 2, 3]), ('stock', 69, 1, [1, 2, 3]), ('purchase_item', 70, 1, [1, 2, 3]), ('sale_item', 71, 1, [1, 2, 3])]
+phase workers requests success failed rejected req/s mean_ms p95_ms serialization connection ambiguous
+{'roach1': {'sessions': 78, 'status': 'UP', 'ranges_unavailable': 0.0, 'sys_cpu_combined_percent_normalized': 0.053374, 'ranges_underreplicated': 0.0, 'sql_query_count': 331.0}, 'roach2': {'sessions': 77, 'status': 'UP', 'ranges_underreplicated': 0.0, 'ranges_unavailable': 0.0, 'sys_cpu_combined_percent_normalized': 0.033504, 'sql_query_count': 314.0}, 'roach3': {'sessions': 77, 'status': 'UP', 'sys_cpu_combined_percent_normalized': 0.030413, 'ranges_underreplicated': 0.0, 'ranges_unavailable': 0.0, 'sql_query_count': 312.0}}
+normal 1 100 100 0 0 11.49 86.9 124.2 0 0 0
+{'roach1': {'sessions': 111, 'status': 'UP', 'ranges_unavailable': 0.0, 'sys_cpu_combined_percent_normalized': 0.056856, 'ranges_underreplicated': 0.0, 'sql_query_count': 496.0}, 'roach2': {'sessions': 111, 'status': 'UP', 'sys_cpu_combined_percent_normalized': 0.049081, 'sql_query_count': 484.0, 'ranges_underreplicated': 0.0, 'ranges_unavailable': 0.0}, 'roach3': {'sessions': 110, 'status': 'UP', 'sys_cpu_combined_percent_normalized': 0.049224, 'ranges_underreplicated': 0.0, 'ranges_unavailable': 0.0, 'sql_query_count': 477.0}}
+WARNING:root:serialization 40001 retry 1 in 0.19s
+normal 10 100 100 0 0 38.0 240.28 520.28 1 0 0
+{'roach1': {'sessions': 145, 'status': 'UP', 'ranges_unavailable': 0.0, 'sys_cpu_combined_percent_normalized': 0.056856, 'ranges_underreplicated': 0.0, 'sql_query_count': 666.0}, 'roach2': {'sessions': 144, 'status': 'UP', 'ranges_unavailable': 0.0, 'sql_query_count': 649.0, 'sys_cpu_combined_percent_normalized': 0.049081, 'ranges_underreplicated': 0.0}, 'roach3': {'sessions': 144, 'status': 'UP', 'sys_cpu_combined_percent_normalized': 0.049224, 'ranges_underreplicated': 0.0, 'ranges_unavailable': 0.0, 'sql_query_count': 645.0}}
+WARNING:root:serialization 40001 retry 1 in 0.17s
+WARNING:root:serialization 40001 retry 1 in 0.18s
+WARNING:root:serialization 40001 retry 1 in 0.11s
+WARNING:root:serialization 40001 retry 1 in 0.11s
+WARNING:root:serialization 40001 retry 1 in 0.14s
+WARNING:root:serialization 40001 retry 1 in 0.12s
+WARNING:root:serialization 40001 retry 1 in 0.12s
+WARNING:root:serialization 40001 retry 1 in 0.13s
+WARNING:root:serialization 40001 retry 1 in 0.15s
+WARNING:root:serialization 40001 retry 1 in 0.11s
+WARNING:root:serialization 40001 retry 1 in 0.10s
+WARNING:root:serialization 40001 retry 2 in 0.25s
+WARNING:root:serialization 40001 retry 2 in 0.36s
+WARNING:root:serialization 40001 retry 1 in 0.14s
+WARNING:root:serialization 40001 retry 2 in 0.35s
+WARNING:root:serialization 40001 retry 2 in 0.21s
+WARNING:root:serialization 40001 retry 1 in 0.17s
+WARNING:root:serialization 40001 retry 1 in 0.20s
+WARNING:root:serialization 40001 retry 1 in 0.16s
+WARNING:root:serialization 40001 retry 2 in 0.26s
+WARNING:root:serialization 40001 retry 2 in 0.35s
+WARNING:root:serialization 40001 retry 1 in 0.11s
+WARNING:root:serialization 40001 retry 2 in 0.27s
+WARNING:root:serialization 40001 retry 3 in 0.49s
+WARNING:root:serialization 40001 retry 3 in 0.80s
+WARNING:root:serialization 40001 retry 2 in 0.20s
+WARNING:root:serialization 40001 retry 1 in 0.18s
+WARNING:root:serialization 40001 retry 2 in 0.23s
+WARNING:root:serialization 40001 retry 1 in 0.16s
+WARNING:root:serialization 40001 retry 1 in 0.15s
+WARNING:root:serialization 40001 retry 2 in 0.24s
+WARNING:root:serialization 40001 retry 1 in 0.13s
+WARNING:root:serialization 40001 retry 3 in 0.49s
+WARNING:root:serialization 40001 retry 1 in 0.10s
+WARNING:root:serialization 40001 retry 2 in 0.26s
+WARNING:root:serialization 40001 retry 3 in 0.51s
+WARNING:root:serialization 40001 retry 2 in 0.39s
+WARNING:root:serialization 40001 retry 2 in 0.38s
+WARNING:root:serialization 40001 retry 3 in 0.52s
+WARNING:root:serialization 40001 retry 2 in 0.22s
+WARNING:root:serialization 40001 retry 3 in 0.62s
+normal 25 100 100 0 0 16.02 1108.0 4126.09 41 0 0
+{'roach1': {'sessions': 192, 'status': 'UP', 'ranges_unavailable': 0.0, 'sys_cpu_combined_percent_normalized': 0.099393, 'ranges_underreplicated': 0.0, 'sql_query_count': 873.0}, 'roach2': {'sessions': 191, 'status': 'UP', 'sys_cpu_combined_percent_normalized': 0.111199, 'sql_query_count': 848.0, 'ranges_underreplicated': 0.0, 'ranges_unavailable': 0.0}, 'roach3': {'sessions': 191, 'status': 'UP', 'sys_cpu_combined_percent_normalized': 0.092413, 'ranges_underreplicated': 0.0, 'ranges_unavailable': 0.0, 'sql_query_count': 862.0}}
+WARNING:root:serialization 40001 retry 1 in 0.11s
+WARNING:root:serialization 40001 retry 1 in 0.12s
+WARNING:root:serialization 40001 retry 1 in 0.11s
+WARNING:root:serialization 40001 retry 1 in 0.18s
+WARNING:root:serialization 40001 retry 1 in 0.12s
+WARNING:root:serialization 40001 retry 1 in 0.19s
+WARNING:root:serialization 40001 retry 1 in 0.19s
+WARNING:root:serialization 40001 retry 1 in 0.17s
+WARNING:root:serialization 40001 retry 1 in 0.14s
+WARNING:root:serialization 40001 retry 1 in 0.20s
+WARNING:root:serialization 40001 retry 2 in 0.24s
+WARNING:root:serialization 40001 retry 1 in 0.19s
+WARNING:root:serialization 40001 retry 1 in 0.14s
+WARNING:root:serialization 40001 retry 1 in 0.14s
+WARNING:root:serialization 40001 retry 1 in 0.14s
+WARNING:root:serialization 40001 retry 1 in 0.17s
+WARNING:root:serialization 40001 retry 1 in 0.15s
+WARNING:root:serialization 40001 retry 1 in 0.18s
+WARNING:root:serialization 40001 retry 1 in 0.11s
+WARNING:root:serialization 40001 retry 1 in 0.19s
+WARNING:root:serialization 40001 retry 2 in 0.21s
+WARNING:root:serialization 40001 retry 1 in 0.11s
+WARNING:root:serialization 40001 retry 1 in 0.17s
+WARNING:root:serialization 40001 retry 1 in 0.15s
+WARNING:root:serialization 40001 retry 1 in 0.16s
+WARNING:root:serialization 40001 retry 1 in 0.18s
+WARNING:root:serialization 40001 retry 3 in 0.60s
+WARNING:root:serialization 40001 retry 1 in 0.14s
+WARNING:root:serialization 40001 retry 2 in 0.38s
+WARNING:root:serialization 40001 retry 2 in 0.26s
+WARNING:root:serialization 40001 retry 2 in 0.35s
+WARNING:root:serialization 40001 retry 2 in 0.38s
+WARNING:root:serialization 40001 retry 2 in 0.22s
+WARNING:root:serialization 40001 retry 1 in 0.17s
+WARNING:root:serialization 40001 retry 1 in 0.16s
+WARNING:root:serialization 40001 retry 2 in 0.24s
+WARNING:root:serialization 40001 retry 2 in 0.30s
+WARNING:root:serialization 40001 retry 2 in 0.36s
+WARNING:root:serialization 40001 retry 2 in 0.40s
+WARNING:root:serialization 40001 retry 2 in 0.23s
+WARNING:root:serialization 40001 retry 2 in 0.24s
+WARNING:root:serialization 40001 retry 2 in 0.40s
+WARNING:root:serialization 40001 retry 2 in 0.36s
+WARNING:root:serialization 40001 retry 2 in 0.30s
+WARNING:root:serialization 40001 retry 2 in 0.25s
+WARNING:root:serialization 40001 retry 2 in 0.20s
+WARNING:root:serialization 40001 retry 2 in 0.40s
+WARNING:root:serialization 40001 retry 1 in 0.14s
+WARNING:root:serialization 40001 retry 3 in 0.41s
+WARNING:root:serialization 40001 retry 2 in 0.24s
+WARNING:root:serialization 40001 retry 3 in 0.66s
+WARNING:root:serialization 40001 retry 2 in 0.23s
+WARNING:root:serialization 40001 retry 3 in 0.46s
+WARNING:root:serialization 40001 retry 2 in 0.26s
+WARNING:root:serialization 40001 retry 2 in 0.36s
+WARNING:root:serialization 40001 retry 3 in 0.61s
+WARNING:root:serialization 40001 retry 3 in 0.58s
+WARNING:root:serialization 40001 retry 1 in 0.12s
+WARNING:root:serialization 40001 retry 1 in 0.12s
+WARNING:root:serialization 40001 retry 1 in 0.15s
+normal 50 100 100 0 0 17.39 1904.67 3890.59 60 0 0
+{'roach1': {'sessions': 245, 'status': 'UP', 'ranges_unavailable': 0.0, 'sys_cpu_combined_percent_normalized': 0.141479, 'ranges_underreplicated': 0.0, 'sql_query_count': 1102.0}, 'roach2': {'sessions': 245, 'status': 'UP', 'ranges_unavailable': 0.0, 'sql_query_count': 1064.0, 'sys_cpu_combined_percent_normalized': 0.111199, 'ranges_underreplicated': 0.0}, 'roach3': {'sessions': 244, 'status': 'UP', 'sys_cpu_combined_percent_normalized': 0.092413, 'ranges_underreplicated': 0.0, 'ranges_unavailable': 0.0, 'sql_query_count': 1097.0}}
+{'roach1': {'sessions': 245, 'status': 'UP', 'ranges_unavailable': 0.0, 'sys_cpu_combined_percent_normalized': 0.141479, 'ranges_underreplicated': 0.0, 'sql_query_count': 1102.0}, 'roach2': {'sessions': 245, 'status': 'UP', 'ranges_unavailable': 0.0, 'sql_query_count': 1064.0, 'sys_cpu_combined_percent_normalized': 0.111199, 'ranges_underreplicated': 0.0}, 'roach3': {'sessions': 244, 'status': 'UP', 'sys_cpu_combined_percent_normalized': 0.092413, 'ranges_underreplicated': 0.0, 'ranges_unavailable': 0.0, 'sql_query_count': 1097.0}}
+table, range, leaseholder, voters [('product', 64, 1, [1, 2, 3]), ('warehouse', 65, 3, [1, 2, 3]), ('supplier', 66, 1, [1, 2, 3]), ('purchase', 67, 2, [1, 2, 3]), ('sale', 68, 2, [1, 2, 3]), ('stock', 69, 1, [1, 2, 3]), ('purchase_item', 70, 1, [1, 2, 3]), ('sale_item', 71, 1, [1, 2, 3])]
+ Container distributed-inventory-roach1-1 Stopping
+WARNING:root:connection  retry 1 in 0.18s
+ Container distributed-inventory-roach1-1 Stopped
+WARNING:root:connection  retry 1 in 0.17s
+gateways ['roach1', 'roach3'] stock (5,) transition retries Counter({'connection': 2})
+Transition purchases 32
+{'roach1': {'sessions': 251, 'status': 'DOWN'}, 'roach2': {'sessions': 262, 'status': 'UP', 'ranges_unavailable': 0.0, 'sys_cpu_combined_percent_normalized': 0.034753, 'sql_query_count': 1148.0, 'ranges_underreplicated': 28.0}, 'roach3': {'sessions': 261, 'status': 'UP', 'sys_cpu_combined_percent_normalized': 0.031194, 'ranges_underreplicated': 42.0, 'ranges_unavailable': 0.0, 'sql_query_count': 1179.0}}
+WARNING:root:serialization 40001 retry 1 in 0.19s
+WARNING:root:serialization 40001 retry 1 in 0.14s
+WARNING:root:serialization 40001 retry 1 in 0.20s
+WARNING:root:serialization 40001 retry 1 in 0.17s
+WARNING:root:serialization 40001 retry 1 in 0.12s
+WARNING:root:serialization 40001 retry 1 in 0.19s
+WARNING:root:serialization 40001 retry 1 in 0.11s
+WARNING:root:serialization 40001 retry 1 in 0.12s
+WARNING:root:serialization 40001 retry 1 in 0.13s
+WARNING:root:serialization 40001 retry 1 in 0.11s
+WARNING:root:serialization 40001 retry 1 in 0.15s
+WARNING:root:serialization 40001 retry 2 in 0.32s
+WARNING:root:serialization 40001 retry 1 in 0.13s
+WARNING:root:serialization 40001 retry 2 in 0.28s
+WARNING:root:serialization 40001 retry 2 in 0.37s
+WARNING:root:serialization 40001 retry 2 in 0.24s
+WARNING:root:serialization 40001 retry 2 in 0.22s
+WARNING:root:serialization 40001 retry 2 in 0.30s
+WARNING:root:serialization 40001 retry 2 in 0.38s
+WARNING:root:serialization 40001 retry 2 in 0.29s
+WARNING:root:serialization 40001 retry 1 in 0.19s
+WARNING:root:serialization 40001 retry 2 in 0.30s
+WARNING:root:serialization 40001 retry 1 in 0.10s
+WARNING:root:serialization 40001 retry 1 in 0.18s
+WARNING:root:serialization 40001 retry 2 in 0.35s
+WARNING:root:serialization 40001 retry 1 in 0.13s
+WARNING:root:serialization 40001 retry 1 in 0.16s
+WARNING:root:serialization 40001 retry 1 in 0.16s
+WARNING:root:serialization 40001 retry 1 in 0.11s
+WARNING:root:serialization 40001 retry 1 in 0.10s
+WARNING:root:serialization 40001 retry 3 in 0.58s
+WARNING:root:serialization 40001 retry 1 in 0.19s
+WARNING:root:serialization 40001 retry 3 in 0.59s
+WARNING:root:serialization 40001 retry 3 in 0.59s
+WARNING:root:serialization 40001 retry 2 in 0.21s
+WARNING:root:serialization 40001 retry 3 in 0.65s
+WARNING:root:serialization 40001 retry 1 in 0.10s
+WARNING:root:serialization 40001 retry 1 in 0.10s
+WARNING:root:serialization 40001 retry 1 in 0.10s
+WARNING:root:serialization 40001 retry 1 in 0.11s
+WARNING:root:serialization 40001 retry 3 in 0.70s
+WARNING:root:serialization 40001 retry 1 in 0.11s
+WARNING:root:serialization 40001 retry 2 in 0.28s
+WARNING:root:serialization 40001 retry 1 in 0.13s
+WARNING:root:serialization 40001 retry 1 in 0.14s
+WARNING:root:serialization 40001 retry 2 in 0.35s
+WARNING:root:serialization 40001 retry 3 in 0.62s
+WARNING:root:serialization 40001 retry 2 in 0.23s
+WARNING:root:serialization 40001 retry 2 in 0.33s
+WARNING:root:serialization 40001 retry 2 in 0.37s
+WARNING:root:serialization 40001 retry 2 in 0.21s
+WARNING:root:serialization 40001 retry 1 in 0.11s
+WARNING:root:serialization 40001 retry 1 in 0.17s
+WARNING:root:serialization 40001 retry 1 in 0.17s
+WARNING:root:serialization 40001 retry 1 in 0.14s
+WARNING:root:serialization 40001 retry 1 in 0.16s
+WARNING:root:serialization 40001 retry 1 in 0.14s
+WARNING:root:serialization 40001 retry 1 in 0.11s
+WARNING:root:serialization 40001 retry 1 in 0.16s
+WARNING:root:serialization 40001 retry 1 in 0.19s
+WARNING:root:serialization 40001 retry 1 in 0.20s
+down 50 100 100 0 0 19.08 1984.83 4313.81 61 0 0
+{'roach1': {'sessions': 251, 'status': 'DOWN'}, 'roach2': {'sessions': 342, 'status': 'UP', 'sys_cpu_combined_percent_normalized': 0.034753, 'sql_query_count': 1482.0, 'ranges_underreplicated': 28.0, 'ranges_unavailable': 0.0}, 'roach3': {'sessions': 342, 'status': 'UP', 'sys_cpu_combined_percent_normalized': 0.031194, 'ranges_underreplicated': 42.0, 'ranges_unavailable': 0.0, 'sql_query_count': 1528.0}}
+ Container distributed-inventory-roach1-1 Starting
+ Container distributed-inventory-roach1-1 Started
+{'roach1': {'sessions': 251, 'status': 'DOWN'}, 'roach2': {'sessions': 342, 'status': 'UP', 'ranges_unavailable': 0.0, 'sql_query_count': 1482.0, 'sys_cpu_combined_percent_normalized': 0.11257, 'ranges_underreplicated': 32.0}, 'roach3': {'sessions': 342, 'status': 'UP', 'sys_cpu_combined_percent_normalized': 0.102725, 'ranges_underreplicated': 39.0, 'ranges_unavailable': 0.0, 'sql_query_count': 1528.0}}
+{'roach1': {'sessions': 251, 'status': 'DOWN'}, 'roach2': {'sessions': 342, 'status': 'UP', 'sql_query_count': 1482.0, 'sys_cpu_combined_percent_normalized': 0.062974, 'ranges_underreplicated': 0.0, 'ranges_unavailable': 0.0}, 'roach3': {'sessions': 342, 'status': 'UP', 'sys_cpu_combined_percent_normalized': 0.102725, 'ranges_underreplicated': 39.0, 'ranges_unavailable': 0.0, 'sql_query_count': 1528.0}}
+{'roach1': {'sessions': 251, 'status': 'UP', 'sql_query_count': 0.0, 'ranges_underreplicated': 0.0, 'sys_cpu_combined_percent_normalized': 0.0, 'ranges_unavailable': 0.0}, 'roach2': {'sessions': 343, 'status': 'UP', 'sql_query_count': 1485.0, 'sys_cpu_combined_percent_normalized': 0.062974, 'ranges_underreplicated': 0.0, 'ranges_unavailable': 0.0}, 'roach3': {'sessions': 342, 'status': 'UP', 'sys_cpu_combined_percent_normalized': 0.056518, 'ranges_underreplicated': 0.0, 'ranges_unavailable': 0.0, 'sql_query_count': 1528.0}}
+table, range, leaseholder, voters [('product', 64, 3, [1, 2, 3]), ('warehouse', 65, 3, [1, 2, 3]), ('supplier', 66, 2, [1, 2, 3]), ('purchase', 67, 2, [1, 2, 3]), ('sale', 68, 2, [1, 2, 3]), ('stock', 69, 3, [1, 2, 3]), ('purchase_item', 70, 3, [1, 2, 3]), ('sale_item', 71, 2, [1, 2, 3])]
+WARNING:root:serialization 40001 retry 1 in 0.12s
+WARNING:root:serialization 40001 retry 1 in 0.14s
+WARNING:root:serialization 40001 retry 1 in 0.13s
+WARNING:root:serialization 40001 retry 1 in 0.11s
+WARNING:root:serialization 40001 retry 1 in 0.16s
+WARNING:root:serialization 40001 retry 1 in 0.10s
+WARNING:root:serialization 40001 retry 1 in 0.19s
+WARNING:root:serialization 40001 retry 1 in 0.16s
+WARNING:root:serialization 40001 retry 1 in 0.16s
+WARNING:root:serialization 40001 retry 1 in 0.17s
+WARNING:root:serialization 40001 retry 1 in 0.13s
+WARNING:root:serialization 40001 retry 1 in 0.19s
+WARNING:root:serialization 40001 retry 1 in 0.17s
+WARNING:root:serialization 40001 retry 1 in 0.18s
+WARNING:root:serialization 40001 retry 1 in 0.20s
+WARNING:root:serialization 40001 retry 1 in 0.16s
+WARNING:root:serialization 40001 retry 1 in 0.15s
+WARNING:root:serialization 40001 retry 1 in 0.11s
+WARNING:root:serialization 40001 retry 2 in 0.25s
+WARNING:root:serialization 40001 retry 1 in 0.18s
+WARNING:root:serialization 40001 retry 1 in 0.14s
+WARNING:root:serialization 40001 retry 1 in 0.14s
+WARNING:root:serialization 40001 retry 1 in 0.15s
+WARNING:root:serialization 40001 retry 2 in 0.23s
+WARNING:root:serialization 40001 retry 1 in 0.17s
+WARNING:root:serialization 40001 retry 1 in 0.16s
+WARNING:root:serialization 40001 retry 1 in 0.18s
+WARNING:root:serialization 40001 retry 2 in 0.27s
+WARNING:root:serialization 40001 retry 1 in 0.14s
+WARNING:root:serialization 40001 retry 2 in 0.25s
+WARNING:root:serialization 40001 retry 1 in 0.10s
+WARNING:root:serialization 40001 retry 2 in 0.24s
+WARNING:root:serialization 40001 retry 2 in 0.21s
+WARNING:root:serialization 40001 retry 1 in 0.18s
+WARNING:root:serialization 40001 retry 2 in 0.21s
+WARNING:root:serialization 40001 retry 2 in 0.29s
+WARNING:root:serialization 40001 retry 2 in 0.35s
+WARNING:root:serialization 40001 retry 2 in 0.33s
+WARNING:root:serialization 40001 retry 2 in 0.28s
+WARNING:root:serialization 40001 retry 2 in 0.38s
+WARNING:root:serialization 40001 retry 2 in 0.21s
+WARNING:root:serialization 40001 retry 1 in 0.19s
+WARNING:root:serialization 40001 retry 2 in 0.31s
+WARNING:root:serialization 40001 retry 2 in 0.32s
+WARNING:root:serialization 40001 retry 2 in 0.21s
+WARNING:root:serialization 40001 retry 3 in 0.56s
+WARNING:root:serialization 40001 retry 3 in 0.55s
+WARNING:root:serialization 40001 retry 2 in 0.38s
+WARNING:root:serialization 40001 retry 2 in 0.24s
+WARNING:root:serialization 40001 retry 2 in 0.24s
+WARNING:root:serialization 40001 retry 3 in 0.61s
+WARNING:root:serialization 40001 retry 2 in 0.23s
+WARNING:root:serialization 40001 retry 2 in 0.28s
+WARNING:root:serialization 40001 retry 3 in 0.79s
+WARNING:root:serialization 40001 retry 2 in 0.28s
+WARNING:root:serialization 40001 retry 1 in 0.15s
+WARNING:root:serialization 40001 retry 3 in 0.72s
+WARNING:root:serialization 40001 retry 3 in 0.47s
+WARNING:root:serialization 40001 retry 2 in 0.23s
+WARNING:root:serialization 40001 retry 1 in 0.15s
+WARNING:root:serialization 40001 retry 1 in 0.20s
+WARNING:root:serialization 40001 retry 2 in 0.38s
+WARNING:root:serialization 40001 retry 3 in 0.68s
+WARNING:root:serialization 40001 retry 3 in 0.75s
+WARNING:root:serialization 40001 retry 3 in 0.53s
+WARNING:root:serialization 40001 retry 3 in 0.55s
+WARNING:root:serialization 40001 retry 3 in 0.41s
+WARNING:root:serialization 40001 retry 3 in 0.73s
+WARNING:root:serialization 40001 retry 3 in 0.63s
+WARNING:root:serialization 40001 retry 2 in 0.37s
+WARNING:root:serialization 40001 retry 3 in 0.75s
+WARNING:root:serialization 40001 retry 3 in 0.74s
+WARNING:root:serialization 40001 retry 3 in 0.48s
+WARNING:root:serialization 40001 retry 2 in 0.30s
+WARNING:root:serialization 40001 retry 1 in 0.18s
+WARNING:root:serialization 40001 retry 4 in 1.21s
+recovered 50 100 100 0 0 10.65 2389.47 6167.28 76 0 0
+{'roach1': {'sessions': 310, 'status': 'UP', 'sql_query_count': 219.0, 'ranges_underreplicated': 0.0, 'sys_cpu_combined_percent_normalized': 0.0, 'ranges_unavailable': 0.0}, 'roach2': {'sessions': 402, 'status': 'UP', 'sys_cpu_combined_percent_normalized': 0.139728, 'sql_query_count': 1735.0, 'ranges_underreplicated': 0.0, 'ranges_unavailable': 0.0}, 'roach3': {'sessions': 402, 'status': 'UP', 'sys_cpu_combined_percent_normalized': 0.135993, 'ranges_underreplicated': 0.0, 'ranges_unavailable': 0.0, 'sql_query_count': 1794.0}}

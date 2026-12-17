@@ -1,0 +1,1017 @@
+{
+  "diagramType": 1,
+  "data": {
+    "nodes": [
+      {
+        "id": "95e32a76-af81-4c75-bbc6-7da3c28d017a",
+        "type": "Entity",
+        "position": {
+          "x": 865,
+          "y": 765
+        },
+        "data": {
+          "label": "Product",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "a0514b02-049d-4337-8d60-f9b8da2d9584",
+        "parentId": "95e32a76-af81-4c75-bbc6-7da3c28d017a",
+        "type": "Attribute",
+        "position": {
+          "x": -177,
+          "y": 150
+        },
+        "data": {
+          "label": "product_id",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "3ac25f6c-cb1a-4df4-ada7-db5fa29b881f",
+        "parentId": "95e32a76-af81-4c75-bbc6-7da3c28d017a",
+        "type": "Attribute",
+        "position": {
+          "x": -36.75378797541248,
+          "y": 190.75378797541248
+        },
+        "data": {
+          "label": "product_name",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "708afe4b-6409-4e59-baf0-2f5fdbb2e77a",
+        "parentId": "95e32a76-af81-4c75-bbc6-7da3c28d017a",
+        "type": "Attribute",
+        "position": {
+          "x": 103,
+          "y": 191
+        },
+        "data": {
+          "label": "sku",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "b5962b2b-d7cd-43e1-b1b9-45cab967ac01",
+        "parentId": "95e32a76-af81-4c75-bbc6-7da3c28d017a",
+        "type": "Attribute",
+        "position": {
+          "x": 243.24621202458752,
+          "y": 151.24621202458752
+        },
+        "data": {
+          "label": "selling_price",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "269e146a-ecb3-4a4b-9039-4fa1d248128c",
+        "type": "Entity",
+        "position": {
+          "x": 845,
+          "y": 285
+        },
+        "data": {
+          "label": "Warehouse",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "d9da3e5f-5f71-4bd0-842e-dfc9acba2568",
+        "parentId": "269e146a-ecb3-4a4b-9039-4fa1d248128c",
+        "type": "Attribute",
+        "position": {
+          "x": -154,
+          "y": -160
+        },
+        "data": {
+          "label": "warehouse_id",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "6f427fa7-1087-4d89-8401-fa0dcaa23e30",
+        "parentId": "269e146a-ecb3-4a4b-9039-4fa1d248128c",
+        "type": "Attribute",
+        "position": {
+          "x": 35.24621202458752,
+          "y": -159.2462120245875
+        },
+        "data": {
+          "label": "warehouse_name",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "ababe048-2afd-4b07-960e-1640ec83e0f7",
+        "parentId": "269e146a-ecb3-4a4b-9039-4fa1d248128c",
+        "type": "Attribute",
+        "position": {
+          "x": 186,
+          "y": -49
+        },
+        "data": {
+          "label": "location",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "fb6552b0-c406-4b72-a664-b74fc2bde7ec",
+        "type": "Entity",
+        "position": {
+          "x": 415,
+          "y": 235
+        },
+        "data": {
+          "label": "Supplier",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "0e1211bf-e03a-4d29-8f51-e85edf080522",
+        "parentId": "fb6552b0-c406-4b72-a664-b74fc2bde7ec",
+        "type": "Attribute",
+        "position": {
+          "x": -204,
+          "y": -130
+        },
+        "data": {
+          "label": "supplier_id",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "c291ad45-b82d-4cf2-acad-5fba9830fef9",
+        "parentId": "fb6552b0-c406-4b72-a664-b74fc2bde7ec",
+        "type": "Attribute",
+        "position": {
+          "x": -24.753787975412536,
+          "y": -129.2462120245875
+        },
+        "data": {
+          "label": "supplier_name",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "3826d23e-31e0-4d16-88b3-815f987ecd44",
+        "parentId": "fb6552b0-c406-4b72-a664-b74fc2bde7ec",
+        "type": "Attribute",
+        "position": {
+          "x": 136,
+          "y": -39
+        },
+        "data": {
+          "label": "phone",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": true,
+        "dragging": false
+      },
+      {
+        "id": "6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+        "type": "Entity",
+        "position": {
+          "x": 322,
+          "y": 621
+        },
+        "data": {
+          "label": "Purchase",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "f9db9f27-fffc-44bd-b176-b7d9b983d5c1",
+        "parentId": "6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+        "type": "Attribute",
+        "position": {
+          "x": -184,
+          "y": -136
+        },
+        "data": {
+          "label": "purchase_id",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "d98102ad-0e93-4605-ab61-f60619d3cd0b",
+        "parentId": "6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+        "type": "Attribute",
+        "position": {
+          "x": -251.75378797541254,
+          "y": 14.753787975412479
+        },
+        "data": {
+          "label": "purchased_at",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "f3ebaf0b-cb36-4290-993a-f1a411483e2d",
+        "parentId": "6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+        "type": "Attribute",
+        "position": {
+          "x": -181,
+          "y": 155
+        },
+        "data": {
+          "label": "purchase_status",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "ebc7ecc9-176b-4801-962e-32b45b539eed",
+        "type": "Entity",
+        "position": {
+          "x": 1395,
+          "y": 621
+        },
+        "data": {
+          "label": "Sale",
+          "type": "Regular",
+          "isConnectable": false,
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "7f00c2ea-0e9d-4b45-a175-d61aeccfd4cb",
+        "parentId": "ebc7ecc9-176b-4801-962e-32b45b539eed",
+        "type": "Attribute",
+        "position": {
+          "x": 106,
+          "y": -146
+        },
+        "data": {
+          "label": "sale_id",
+          "types": {
+            "Unique": true
+          },
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "c98fe9d3-9c98-4ee0-9a39-5947d8fef512",
+        "parentId": "ebc7ecc9-176b-4801-962e-32b45b539eed",
+        "type": "Attribute",
+        "position": {
+          "x": 126.24621202458752,
+          "y": 169.75378797541248
+        },
+        "data": {
+          "label": "sold_at",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "55fa7ad7-3709-4b61-af73-9787ba8af39e",
+        "parentId": "ebc7ecc9-176b-4801-962e-32b45b539eed",
+        "type": "Attribute",
+        "position": {
+          "x": 105,
+          "y": -1.2858791391047208e-14
+        },
+        "data": {
+          "label": "sale_status",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "eed19638-a4b7-44d8-b690-fbaf72d8669d",
+        "type": "Relationship",
+        "position": {
+          "x": 368.5,
+          "y": 428
+        },
+        "data": {
+          "label": "Supplies",
+          "sourceEntityDetails": {
+            "id": "fb6552b0-c406-4b72-a664-b74fc2bde7ec",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "targetEntityDetails": {
+            "id": "6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false
+      },
+      {
+        "id": "488b7bf5-b583-4e52-a9d7-65c5b899cfaf",
+        "type": "Relationship",
+        "position": {
+          "x": 583.5,
+          "y": 453
+        },
+        "data": {
+          "label": "Receives",
+          "sourceEntityDetails": {
+            "id": "269e146a-ecb3-4a4b-9039-4fa1d248128c",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "targetEntityDetails": {
+            "id": "6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false
+      },
+      {
+        "id": "1a369b1a-e89d-4eb3-bd67-90cab8f72b89",
+        "type": "Relationship",
+        "position": {
+          "x": 1120,
+          "y": 453
+        },
+        "data": {
+          "label": "Fulfills",
+          "sourceEntityDetails": {
+            "id": "269e146a-ecb3-4a4b-9039-4fa1d248128c",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "One"
+          },
+          "targetEntityDetails": {
+            "id": "ebc7ecc9-176b-4801-962e-32b45b539eed",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false
+      },
+      {
+        "id": "ded8dcd7-fe5b-4607-b36a-371197a597d1",
+        "type": "Relationship",
+        "position": {
+          "x": 855,
+          "y": 525
+        },
+        "data": {
+          "label": "Stocks",
+          "sourceEntityDetails": {
+            "id": "269e146a-ecb3-4a4b-9039-4fa1d248128c",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "95e32a76-af81-4c75-bbc6-7da3c28d017a",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false
+      },
+      {
+        "id": "7618171f-1b41-4459-a4b2-c26d673227ed",
+        "parentId": "ded8dcd7-fe5b-4607-b36a-371197a597d1",
+        "type": "Attribute",
+        "position": {
+          "x": -137,
+          "y": -30
+        },
+        "data": {
+          "label": "quantity_on_hand",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "50adc9be-fbd9-41a8-b37a-26262eadee98",
+        "parentId": "ded8dcd7-fe5b-4607-b36a-371197a597d1",
+        "type": "Attribute",
+        "position": {
+          "x": 143.24621202458752,
+          "y": -29.24621202458752
+        },
+        "data": {
+          "label": "reorder_level",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false,
+        "dragging": false
+      },
+      {
+        "id": "f3555fad-23f6-41bc-84cd-ed981b394e88",
+        "type": "Relationship",
+        "position": {
+          "x": 593.5,
+          "y": 693
+        },
+        "data": {
+          "label": "PurchaseItem",
+          "sourceEntityDetails": {
+            "id": "6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "95e32a76-af81-4c75-bbc6-7da3c28d017a",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "Many"
+          },
+          "isSelected": false,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false
+      },
+      {
+        "id": "45459ec8-6c2c-4ba6-a3e6-0a9d3a249e04",
+        "parentId": "f3555fad-23f6-41bc-84cd-ed981b394e88",
+        "type": "Attribute",
+        "position": {
+          "x": -6.429395695523604e-15,
+          "y": -105
+        },
+        "data": {
+          "label": "purchased_qty",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "f3ba4c24-42de-4e3f-9a4f-c98b1b291927",
+        "parentId": "f3555fad-23f6-41bc-84cd-ed981b394e88",
+        "type": "Attribute",
+        "position": {
+          "x": 74.24621202458748,
+          "y": -74.24621202458749
+        },
+        "data": {
+          "label": "unit_cost",
+          "types": [],
+          "isSelected": false,
+          "isConnectable": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "147ce2e8-7805-4197-a566-4e4ed4262a3c",
+        "type": "Relationship",
+        "position": {
+          "x": 1130,
+          "y": 693
+        },
+        "data": {
+          "label": "SaleItem",
+          "sourceEntityDetails": {
+            "id": "ebc7ecc9-176b-4801-962e-32b45b539eed",
+            "minCardinality": "Optional",
+            "maxCardinality": "Many"
+          },
+          "targetEntityDetails": {
+            "id": "95e32a76-af81-4c75-bbc6-7da3c28d017a",
+            "minCardinality": "Mandatory",
+            "maxCardinality": "Many"
+          },
+          "isSelected": true,
+          "isConnectable": true
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        },
+        "selected": false
+      },
+      {
+        "id": "8c382378-564c-4a51-b39d-8a3826611478",
+        "parentId": "147ce2e8-7805-4197-a566-4e4ed4262a3c",
+        "type": "Attribute",
+        "position": {
+          "x": -6.429395695523604e-15,
+          "y": -105
+        },
+        "data": {
+          "label": "sold_qty",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      },
+      {
+        "id": "dfe0bbe1-706c-4814-a074-bcb576b7610a",
+        "parentId": "147ce2e8-7805-4197-a566-4e4ed4262a3c",
+        "type": "Attribute",
+        "position": {
+          "x": 74.24621202458748,
+          "y": -74.24621202458749
+        },
+        "data": {
+          "label": "unit_price",
+          "types": [],
+          "isSelected": false
+        },
+        "measured": {
+          "width": 100,
+          "height": 50
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "554a3e79-72d6-412b-8e1c-a455f7156eb2",
+        "type": "Attribute",
+        "source": "95e32a76-af81-4c75-bbc6-7da3c28d017a",
+        "target": "a0514b02-049d-4337-8d60-f9b8da2d9584"
+      },
+      {
+        "id": "463f2d0f-0c52-4f79-ba00-ce38b534b7e6",
+        "type": "Attribute",
+        "source": "95e32a76-af81-4c75-bbc6-7da3c28d017a",
+        "target": "3ac25f6c-cb1a-4df4-ada7-db5fa29b881f"
+      },
+      {
+        "id": "70d1fd3d-c7dd-42d3-a28e-a3482aa2f34c",
+        "type": "Attribute",
+        "source": "95e32a76-af81-4c75-bbc6-7da3c28d017a",
+        "target": "708afe4b-6409-4e59-baf0-2f5fdbb2e77a"
+      },
+      {
+        "id": "2018e308-e43f-4e73-a3cb-15afa33ceb46",
+        "type": "Attribute",
+        "source": "95e32a76-af81-4c75-bbc6-7da3c28d017a",
+        "target": "b5962b2b-d7cd-43e1-b1b9-45cab967ac01"
+      },
+      {
+        "id": "6a86b1f0-beb8-48fa-845b-59b29da0b351",
+        "type": "Attribute",
+        "source": "269e146a-ecb3-4a4b-9039-4fa1d248128c",
+        "target": "d9da3e5f-5f71-4bd0-842e-dfc9acba2568"
+      },
+      {
+        "id": "be756c3e-9f1e-4994-8763-f88d3c21f059",
+        "type": "Attribute",
+        "source": "269e146a-ecb3-4a4b-9039-4fa1d248128c",
+        "target": "6f427fa7-1087-4d89-8401-fa0dcaa23e30"
+      },
+      {
+        "id": "95529679-8d54-4a66-921e-c93febaf751f",
+        "type": "Attribute",
+        "source": "269e146a-ecb3-4a4b-9039-4fa1d248128c",
+        "target": "ababe048-2afd-4b07-960e-1640ec83e0f7"
+      },
+      {
+        "id": "be302577-d455-46a8-9f2a-a4e99fd1b0bf",
+        "type": "Attribute",
+        "source": "fb6552b0-c406-4b72-a664-b74fc2bde7ec",
+        "target": "0e1211bf-e03a-4d29-8f51-e85edf080522"
+      },
+      {
+        "id": "944ccbe3-6cef-41a5-a6a0-261e23959507",
+        "type": "Attribute",
+        "source": "fb6552b0-c406-4b72-a664-b74fc2bde7ec",
+        "target": "c291ad45-b82d-4cf2-acad-5fba9830fef9"
+      },
+      {
+        "id": "e33b2ac4-59de-4353-ad9e-0bf170c93398",
+        "type": "Attribute",
+        "source": "fb6552b0-c406-4b72-a664-b74fc2bde7ec",
+        "target": "3826d23e-31e0-4d16-88b3-815f987ecd44"
+      },
+      {
+        "id": "2434a64d-6c00-4c7c-9f9b-572fce387daf",
+        "type": "Attribute",
+        "source": "6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+        "target": "f9db9f27-fffc-44bd-b176-b7d9b983d5c1"
+      },
+      {
+        "id": "f88a2956-f9c9-479e-8b4d-8a4374a55403",
+        "type": "Attribute",
+        "source": "6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+        "target": "d98102ad-0e93-4605-ab61-f60619d3cd0b"
+      },
+      {
+        "id": "4ff1fce4-56cf-46ac-bb5d-69a98cf231a6",
+        "type": "Attribute",
+        "source": "6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+        "target": "f3ebaf0b-cb36-4290-993a-f1a411483e2d"
+      },
+      {
+        "id": "59217ce3-cbdd-4dc3-9b45-c202cbce3920",
+        "type": "Attribute",
+        "source": "ebc7ecc9-176b-4801-962e-32b45b539eed",
+        "target": "7f00c2ea-0e9d-4b45-a175-d61aeccfd4cb"
+      },
+      {
+        "id": "695a3a68-4c30-4a4a-a37a-d15162d709f9",
+        "type": "Attribute",
+        "source": "ebc7ecc9-176b-4801-962e-32b45b539eed",
+        "target": "c98fe9d3-9c98-4ee0-9a39-5947d8fef512"
+      },
+      {
+        "id": "c5800bbd-42c5-4a45-b962-39b1dfd1956a",
+        "type": "Attribute",
+        "source": "ebc7ecc9-176b-4801-962e-32b45b539eed",
+        "target": "55fa7ad7-3709-4b61-af73-9787ba8af39e"
+      },
+      {
+        "id": "eed19638-a4b7-44d8-b690-fbaf72d8669d->fb6552b0-c406-4b72-a664-b74fc2bde7ec;fb6552b0-c406-4b72-a664-b74fc2bde7ec->6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+        "type": "Relationship",
+        "source": "eed19638-a4b7-44d8-b690-fbaf72d8669d",
+        "target": "fb6552b0-c406-4b72-a664-b74fc2bde7ec",
+        "data": {
+          "id": "eed19638-a4b7-44d8-b690-fbaf72d8669d->fb6552b0-c406-4b72-a664-b74fc2bde7ec",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "eed19638-a4b7-44d8-b690-fbaf72d8669d->6bd75fa3-5416-499d-8e89-eb54e7da23b7;fb6552b0-c406-4b72-a664-b74fc2bde7ec->6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+        "type": "Relationship",
+        "source": "eed19638-a4b7-44d8-b690-fbaf72d8669d",
+        "target": "6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+        "data": {
+          "id": "eed19638-a4b7-44d8-b690-fbaf72d8669d->6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "488b7bf5-b583-4e52-a9d7-65c5b899cfaf->269e146a-ecb3-4a4b-9039-4fa1d248128c;269e146a-ecb3-4a4b-9039-4fa1d248128c->6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+        "type": "Relationship",
+        "source": "488b7bf5-b583-4e52-a9d7-65c5b899cfaf",
+        "target": "269e146a-ecb3-4a4b-9039-4fa1d248128c",
+        "data": {
+          "id": "488b7bf5-b583-4e52-a9d7-65c5b899cfaf->269e146a-ecb3-4a4b-9039-4fa1d248128c",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "488b7bf5-b583-4e52-a9d7-65c5b899cfaf->6bd75fa3-5416-499d-8e89-eb54e7da23b7;269e146a-ecb3-4a4b-9039-4fa1d248128c->6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+        "type": "Relationship",
+        "source": "488b7bf5-b583-4e52-a9d7-65c5b899cfaf",
+        "target": "6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+        "data": {
+          "id": "488b7bf5-b583-4e52-a9d7-65c5b899cfaf->6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "1a369b1a-e89d-4eb3-bd67-90cab8f72b89->269e146a-ecb3-4a4b-9039-4fa1d248128c;269e146a-ecb3-4a4b-9039-4fa1d248128c->ebc7ecc9-176b-4801-962e-32b45b539eed",
+        "type": "Relationship",
+        "source": "1a369b1a-e89d-4eb3-bd67-90cab8f72b89",
+        "target": "269e146a-ecb3-4a4b-9039-4fa1d248128c",
+        "data": {
+          "id": "1a369b1a-e89d-4eb3-bd67-90cab8f72b89->269e146a-ecb3-4a4b-9039-4fa1d248128c",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "One"
+        }
+      },
+      {
+        "id": "1a369b1a-e89d-4eb3-bd67-90cab8f72b89->ebc7ecc9-176b-4801-962e-32b45b539eed;269e146a-ecb3-4a4b-9039-4fa1d248128c->ebc7ecc9-176b-4801-962e-32b45b539eed",
+        "type": "Relationship",
+        "source": "1a369b1a-e89d-4eb3-bd67-90cab8f72b89",
+        "target": "ebc7ecc9-176b-4801-962e-32b45b539eed",
+        "data": {
+          "id": "1a369b1a-e89d-4eb3-bd67-90cab8f72b89->ebc7ecc9-176b-4801-962e-32b45b539eed",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "ded8dcd7-fe5b-4607-b36a-371197a597d1->269e146a-ecb3-4a4b-9039-4fa1d248128c;269e146a-ecb3-4a4b-9039-4fa1d248128c->95e32a76-af81-4c75-bbc6-7da3c28d017a",
+        "type": "Relationship",
+        "source": "ded8dcd7-fe5b-4607-b36a-371197a597d1",
+        "target": "269e146a-ecb3-4a4b-9039-4fa1d248128c",
+        "data": {
+          "id": "ded8dcd7-fe5b-4607-b36a-371197a597d1->269e146a-ecb3-4a4b-9039-4fa1d248128c",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "ded8dcd7-fe5b-4607-b36a-371197a597d1->95e32a76-af81-4c75-bbc6-7da3c28d017a;269e146a-ecb3-4a4b-9039-4fa1d248128c->95e32a76-af81-4c75-bbc6-7da3c28d017a",
+        "type": "Relationship",
+        "source": "ded8dcd7-fe5b-4607-b36a-371197a597d1",
+        "target": "95e32a76-af81-4c75-bbc6-7da3c28d017a",
+        "data": {
+          "id": "ded8dcd7-fe5b-4607-b36a-371197a597d1->95e32a76-af81-4c75-bbc6-7da3c28d017a",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "ff22e9b5-67cb-4f77-ac31-405a7f442633",
+        "type": "Attribute",
+        "source": "ded8dcd7-fe5b-4607-b36a-371197a597d1",
+        "target": "7618171f-1b41-4459-a4b2-c26d673227ed"
+      },
+      {
+        "id": "7176a334-6e56-4e9a-9071-967f3a14fd93",
+        "type": "Attribute",
+        "source": "ded8dcd7-fe5b-4607-b36a-371197a597d1",
+        "target": "50adc9be-fbd9-41a8-b37a-26262eadee98"
+      },
+      {
+        "id": "f3555fad-23f6-41bc-84cd-ed981b394e88->6bd75fa3-5416-499d-8e89-eb54e7da23b7;6bd75fa3-5416-499d-8e89-eb54e7da23b7->95e32a76-af81-4c75-bbc6-7da3c28d017a",
+        "type": "Relationship",
+        "source": "f3555fad-23f6-41bc-84cd-ed981b394e88",
+        "target": "6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+        "data": {
+          "id": "f3555fad-23f6-41bc-84cd-ed981b394e88->6bd75fa3-5416-499d-8e89-eb54e7da23b7",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "f3555fad-23f6-41bc-84cd-ed981b394e88->95e32a76-af81-4c75-bbc6-7da3c28d017a;6bd75fa3-5416-499d-8e89-eb54e7da23b7->95e32a76-af81-4c75-bbc6-7da3c28d017a",
+        "type": "Relationship",
+        "source": "f3555fad-23f6-41bc-84cd-ed981b394e88",
+        "target": "95e32a76-af81-4c75-bbc6-7da3c28d017a",
+        "data": {
+          "id": "f3555fad-23f6-41bc-84cd-ed981b394e88->95e32a76-af81-4c75-bbc6-7da3c28d017a",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "cd9e6586-c2d2-4cf1-b8d5-c048ec86ffde",
+        "type": "Attribute",
+        "source": "f3555fad-23f6-41bc-84cd-ed981b394e88",
+        "target": "45459ec8-6c2c-4ba6-a3e6-0a9d3a249e04"
+      },
+      {
+        "id": "3093ba07-3f80-424f-8f14-3d45c5519665",
+        "type": "Attribute",
+        "source": "f3555fad-23f6-41bc-84cd-ed981b394e88",
+        "target": "f3ba4c24-42de-4e3f-9a4f-c98b1b291927"
+      },
+      {
+        "id": "147ce2e8-7805-4197-a566-4e4ed4262a3c->ebc7ecc9-176b-4801-962e-32b45b539eed;ebc7ecc9-176b-4801-962e-32b45b539eed->95e32a76-af81-4c75-bbc6-7da3c28d017a",
+        "type": "Relationship",
+        "source": "147ce2e8-7805-4197-a566-4e4ed4262a3c",
+        "target": "ebc7ecc9-176b-4801-962e-32b45b539eed",
+        "data": {
+          "id": "147ce2e8-7805-4197-a566-4e4ed4262a3c->ebc7ecc9-176b-4801-962e-32b45b539eed",
+          "minCardinality": "Optional",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "147ce2e8-7805-4197-a566-4e4ed4262a3c->95e32a76-af81-4c75-bbc6-7da3c28d017a;ebc7ecc9-176b-4801-962e-32b45b539eed->95e32a76-af81-4c75-bbc6-7da3c28d017a",
+        "type": "Relationship",
+        "source": "147ce2e8-7805-4197-a566-4e4ed4262a3c",
+        "target": "95e32a76-af81-4c75-bbc6-7da3c28d017a",
+        "data": {
+          "id": "147ce2e8-7805-4197-a566-4e4ed4262a3c->95e32a76-af81-4c75-bbc6-7da3c28d017a",
+          "minCardinality": "Mandatory",
+          "maxCardinality": "Many"
+        }
+      },
+      {
+        "id": "eb713a18-d9f7-45e2-8e3c-b34ffde8703d",
+        "type": "Attribute",
+        "source": "147ce2e8-7805-4197-a566-4e4ed4262a3c",
+        "target": "8c382378-564c-4a51-b39d-8a3826611478"
+      },
+      {
+        "id": "530b2950-31fa-4ec6-b5a6-0c727b7b70a0",
+        "type": "Attribute",
+        "source": "147ce2e8-7805-4197-a566-4e4ed4262a3c",
+        "target": "dfe0bbe1-706c-4814-a074-bcb576b7610a"
+      }
+    ],
+    "viewport": {
+      "x": 154.9272625890003,
+      "y": 81.1421167484998,
+      "zoom": 0.8431285027029707
+    }
+  },
+  "name": "Commercial Store Inventory - ERD",
+  "folder": {
+    "name": "Diagrams",
+    "folderType": 1,
+    "depth": 0,
+    "id": 527645
+  },
+  "id": 781722,
+  "updatedAtTimestamp": 1797453214
+}

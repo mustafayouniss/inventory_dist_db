@@ -1,0 +1,22 @@
+test_competing (tests.test_inventory.Inventory.test_competing) ... WARNING:root:serialization 40001 retry 1 in 0.12s
+ok
+test_conflict (tests.test_inventory.Inventory.test_conflict) ... ok
+test_duplicates (tests.test_inventory.Inventory.test_duplicates) ... ok
+test_insertions (tests.test_inventory.Inventory.test_insertions) ... ok
+test_insufficient (tests.test_inventory.Inventory.test_insufficient) ... ok
+test_lost_confirmation (tests.test_inventory.Inventory.test_lost_confirmation)
+Commit for real, then hide the first successful response. ... WARNING:root:connection  retry 1 in 0.12s
+ok
+test_partial_rollback (tests.test_inventory.Inventory.test_partial_rollback) ... ok
+test_purchase (tests.test_inventory.Inventory.test_purchase) ... ok
+test_sale (tests.test_inventory.Inventory.test_sale) ... ok
+test_sequential (tests.test_inventory.Inventory.test_sequential) ... ok
+test_server_retry (tests.test_inventory.Inventory.test_server_retry) ... WARNING:root:serialization 40001 retry 1 in 0.13s
+ok
+test_simulated_retry (tests.test_inventory.Inventory.test_simulated_retry) ... WARNING:root:serialization 40001 retry 1 in 0.16s
+ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 7.649s
+
+OK
